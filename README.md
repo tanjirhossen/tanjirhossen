@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Tanjir 👋
 
-<!--
-**tanjirhossen/tanjirhossen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+📍 Chittagong, Bangladesh
+💻 Aspiring Developer | Learning & Building
 
-Here are some ideas to get you started:
+### 🚀 About Me
+- 🌱 Currently learning and building projects
+- 💡 Interested in Web Development & Problem Solving
+- 📫 Reach me: [github.com/tanjirhossen](https://github.com/tanjirhossen)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Skills (Learning)
+`HTML` `CSS` `JavaScript` `Git` `GitHub`
+
+### 📌 Pinned Projects
+Coming soon... Stay tuned!
+
+---
+⭐ Thanks for visit my profile!
