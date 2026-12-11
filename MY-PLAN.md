@@ -40,7 +40,7 @@ HTML, CSS, JavaScript
 Git & GitHub
 Next: React, Node.js (when ready)
 
-5. My GitHub Profile Rules
+4. My GitHub Profile Rules
 Profile Repo: tanjirhossen
 
 Must have a clean Profile README
